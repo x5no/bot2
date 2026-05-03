@@ -1,0 +1,17 @@
+{
+  "name": "forgebot-worker",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "fs": "^0.0.1-security",
+    "node-fetch": "^3.3.2"
+  }
+}
